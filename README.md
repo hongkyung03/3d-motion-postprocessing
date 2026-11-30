@@ -1,5 +1,8 @@
 # 3D Motion Data Post-Processing
 
+- 학번: 20224862
+- 이름: 김홍경
+
 유튜브 안무 영상에서 MediaPipe BlazePose로 3D 관절 데이터를 뽑고, 바닥 높이 보정 후처리를 적용한 뒤 전/후를 비교한 과제 코드입니다.
 
 사용한 영상(클래스)
